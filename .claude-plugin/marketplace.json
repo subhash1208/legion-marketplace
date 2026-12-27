@@ -4,6 +4,10 @@
   "owner": {
     "name": "Legion contributors"
   },
+  "renames": {
+    "legion": "solis",
+    "legion-full": "solis-full"
+  },
   "plugins": [
     {
       "name": "solis",
@@ -23,26 +27,6 @@
         "ref": "main"
       },
       "description": "Legion Solis with its three helper plugins, in one install."
-    },
-    {
-      "name": "legion",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/subhash1208/legion-solis.git",
-        "path": "bundles/legion",
-        "ref": "main"
-      },
-      "description": "Legion is now Legion Solis. This empty plugin only brings the new one."
-    },
-    {
-      "name": "legion-full",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/subhash1208/legion-solis.git",
-        "path": "bundles/legion-full",
-        "ref": "main"
-      },
-      "description": "Legion is now Legion Solis. This bundle only brings Solis with its helper plugins."
     },
     {
       "name": "ponytail",

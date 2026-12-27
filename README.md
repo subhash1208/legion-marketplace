@@ -17,7 +17,6 @@ command in your terminal): see the [install guide](https://github.com/subhash120
 | `solis-full` | Legion Solis with its three helper plugins, in one install |
 | `ponytail`, `property-based-testing`, `mutation-testing` | The helper plugins, by other authors, each fixed to one reviewed version |
 | `pstack` | An optional helper by another author, fixed to one reviewed version |
-| `legion`, `legion-full` | The old names. They are empty and only bring the new ones |
 
 `.claude-plugin/marketplace.json` is written by `tools/product_list.py` in the code repository. Please open issues and pull requests there.
 
