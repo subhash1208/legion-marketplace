@@ -16,7 +16,8 @@
         "repo": "subhash1208/legion-solis",
         "ref": "main"
       },
-      "description": "Legion Solis: an agentic crew setup that takes one prompt to production."
+      "description": "Legion Solis: an agentic crew setup that takes one prompt to production.",
+      "version": "0.10.0"
     },
     {
       "name": "solis-full",
@@ -26,7 +27,8 @@
         "path": "bundles/solis-full",
         "ref": "main"
       },
-      "description": "Legion Solis with its three helper plugins, in one install."
+      "description": "Legion Solis with its three helper plugins, in one install.",
+      "version": "0.10.0"
     },
     {
       "name": "ponytail",
